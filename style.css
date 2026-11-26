@@ -1,0 +1,115 @@
+/* Simple styles for a beginner profile card */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+  margin: 0;
+}
+
+/* Center the card on the page */
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 320px;
+  padding: 24px;
+  background-color: white;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px #00000018;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.eyebrow,
+.status-label {
+  color: #666;
+  font-size: 12px;
+}
+
+h1 { margin-bottom: 5px; }
+
+.role { color: #315caa; }
+
+.bio {
+  color: #555;
+  line-height: 1.5;
+}
+
+.status-text {
+  padding: 8px;
+  background-color: #e8f5e9;
+  border-radius: 6px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #315caa;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover { background-color: #234782; }
+
+.follow-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #ddd;
+}
+
+.card-footer {
+  margin-top: 20px;
+  color: #777;
+  font-size: 11px;
+}
+
+/* JavaScript adds this class when dark mode is selected */
+.dark-mode {
+  background-color: #222;
+  color: white;
+}
+
+.dark-mode .card {
+  background-color: #333;
+  border-color: #555;
+}
+
+.dark-mode .bio,
+.dark-mode .eyebrow,
+.dark-mode .status-label,
+.dark-mode .card-footer,
+.dark-mode .follow-copy {
+  color: #ddd;
+}
+
+.dark-mode .status-text { background-color: #254532; }
+.dark-mode .follow-row { border-color: #555; }
+
+@media (max-width: 380px) {
+  .card { width: 100%; padding: 20px; }
+  .actions { flex-direction: column; }
+}

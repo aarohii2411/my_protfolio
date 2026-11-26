@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>Personal Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <article class="card" id="profile-card" aria-labelledby="profile-name">
+      <div class="card-topline" aria-hidden="true"></div>
+      <div class="avatar-wrap">
+        <img class="avatar" src="1.jpeg">
+        <span class="online-dot" aria-label="Online"></span>
+      </div>
+      <p class="eyebrow">HELLO, I'M</p>
+      <h1 id="profile-name">Aarohi Singh</h1>
+      <p class="role">Aspiring Web Developer</p>
+      <p class="bio">I’m a creative thinker and aspiring web developer passionate about crafting beautiful, responsive, and user-friendly websites. I love exploring new technologies, solving problems, and bringing ideas to life through code.</p>
+
+      <div class="divider" aria-hidden="true"></div>
+      <p class="status-label">CURRENT STATUS</p>
+      <p id="status-text" class="status-text" aria-live="polite">Status: Available for projects</p>
+
+      <div class="actions">
+        <button id="theme-toggle" class="button button-secondary" type="button" aria-pressed="false">Toggle Dark Mode</button>
+        <button id="status-button" class="button button-primary" type="button">Change Status</button>
+      </div>
+
+      
+      <p class="card-footer">© 2026 Aarohi Singh. All rights reserved.</p>
+    </article>
+  </main>
+</body>
+</html>
